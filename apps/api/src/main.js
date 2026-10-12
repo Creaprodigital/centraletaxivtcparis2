@@ -1,5 +1,7 @@
 import dotenv from 'dotenv';
-dotenv.config();
+import { existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+dotenv.config({ path: fileURLToPath(new URL('../.env', import.meta.url)) });
 import express from 'express';
 import cors from 'cors';
 import helmet from 'helmet';
@@ -34,7 +36,8 @@ process.on('SIGTERM', async () => {
 	process.exit();
 });
 
-app.use(helmet());
+// CSP is off: the site loads Google Fonts, Google reviews photos and the booking iframe.
+app.use(helmet({ contentSecurityPolicy: false, crossOriginEmbedderPolicy: false }));
 app.use(cors({
 	origin: process.env.CORS_ORIGIN,
 	credentials: true,
@@ -43,13 +46,26 @@ app.use(morgan('combined'));
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
-app.use('/', routes());
+// The website calls the API under /hcgi/api (see apps/web/src/lib/apiServerClient.js).
+app.use('/hcgi/api', routes());
 
-app.use(errorMiddleware);
-
-app.use((req, res) => {
+app.use('/hcgi/api', (req, res) => {
 	res.status(404).json({ error: 'Route not found' });
 });
+
+// Serve the built website (npm run build) and fall back to index.html for client-side routes.
+const webDir = fileURLToPath(new URL('../../../dist/apps/web', import.meta.url));
+
+if (existsSync(webDir)) {
+	app.use(express.static(webDir));
+	app.get('/{*splat}', (req, res) => {
+		res.sendFile('index.html', { root: webDir });
+	});
+} else {
+	logger.warn(`Website build not found at ${webDir}, run "npm run build" first`);
+}
+
+app.use(errorMiddleware);
 
 const port = process.env.PORT || 3001;
 

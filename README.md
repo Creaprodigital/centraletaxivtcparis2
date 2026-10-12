@@ -23,16 +23,26 @@ cp apps/api/.env.example apps/api/.env   # puis renseigner les valeurs
 ## Lancement
 
 ```bash
-npm run dev     # site (port 3000) + API (port 3001)
+npm run dev     # site (port 3000, proxy /hcgi/api vers l'API) + API (port 3001)
 npm run build   # build du site dans dist/apps/web
-npm start       # API en production
+npm start       # production : site compilé + API sur $PORT
 ```
 
-## Déploiement sur Hostinger
+## Déploiement sur Hostinger (application Node.js)
 
-À chaque push, GitHub Actions compile le site et publie les fichiers prêts à servir
-(`index.html`, `assets/`, `.htaccess`) sur la branche **`deploy`**.
+Une seule application Node sert le site **et** l'API (`/hcgi/api/...`).
 
-Dans hPanel → Site web → **Git**, utilisez ce dépôt avec la branche `deploy`
-et le dossier `public_html` (ne pas déployer la branche du code source : elle n'a pas
-d'`index.html` à la racine, d'où l'erreur 403).
+| Champ hPanel | Valeur |
+|---|---|
+| Framework preset | Other |
+| Node version | 22.x |
+| Build command | `npm run build` |
+| Package manager | npm |
+| Output directory | `dist` |
+| Entry file | `apps/api/src/main.js` |
+
+Variables d'environnement à déclarer dans hPanel (voir `apps/api/.env.example`) :
+`DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, `DB_NAME`, `SMTP_SERVER`, `SMTP_PORT`,
+`SMTP_EMAIL`, `SMTP_PASSWORD`, `SMTP_FROM_NAME`, `GOOGLE_PLACES_API_KEY`.
+
+Les tables MySQL se créent en important `apps/api/src/db/schema.sql` dans phpMyAdmin.

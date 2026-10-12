@@ -404,6 +404,9 @@ export default defineConfig({
 	],
 	server: {
 		port: 3000,
+		proxy: {
+			'/hcgi/api': 'http://localhost:3001',
+		},
 		cors: { origin: AllowedEditorOrigins },
 		headers: {
 			'Cross-Origin-Embedder-Policy': 'credentialless',

@@ -4,10 +4,10 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "dev": "node --trace-deprecation --env-file=.env src/main.js",
-    "start": "node --env-file=.env src/main.js",
+    "dev": "node --trace-deprecation src/main.js",
+    "start": "node src/main.js",
     "lint": "eslint . --quiet",
-    "db:init": "node --env-file=.env src/db/init.js"
+    "db:init": "node --env-file-if-exists=.env src/db/init.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
