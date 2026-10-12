@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Inter", "DM Sans", sans-serif;
+  overflow-x: clip;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 220 13% 13%;
+    --primary: 221.2 83.2% 53.3%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 90% 56%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 220 13% 91%;
+    --muted-foreground: 220 13% 40%;
+    --accent: 220 90% 56%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 221.2 83.2% 53.3%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 13% 13%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 13% 13%;
+    --radius: 0.5rem;
+    
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+  
+  .dark, .admin-theme {
+    --background: 220 13% 10%;
+    --foreground: 0 0% 100%;
+    --primary: 217.2 91.2% 59.8%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 220 90% 56%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 220 13% 16%;
+    --muted-foreground: 220 13% 70%;
+    --accent: 220 13% 16%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 20%;
+    --input: 220 13% 20%;
+    --ring: 217.2 91.2% 59.8%;
+    --card: 220 13% 14%;
+    --card-foreground: 0 0% 100%;
+    --popover: 220 13% 14%;
+    --popover-foreground: 0 0% 100%;
+    
+    --sidebar-background: 220 13% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 13% 16%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 220 13% 20%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer utilities {
+  .touch-target {
+    @apply min-h-[44px] min-w-[44px];
+  }
+  
+  .mobile-fab {
+    @apply w-[52px] h-[52px] p-0 flex items-center justify-center rounded-full sm:w-auto sm:h-auto sm:py-3 sm:px-6;
+  }
+  
+  .mobile-footer-spacing {
+    @apply pb-[100px] sm:pb-12 md:pb-16;
+  }
+
+  .mobile-nav-item {
+    @apply px-5 py-4 text-lg font-semibold sm:px-4 sm:py-3 sm:text-base lg:px-3 lg:py-2 lg:text-sm lg:font-medium;
+  }
+
+  .mobile-subnav-item {
+    @apply px-6 py-3 text-base sm:px-4 sm:py-2 sm:text-sm;
+  }
+
+  .mobile-header-logo {
+    @apply h-[48px] sm:h-[50px] md:h-[56px] w-auto object-contain;
+  }
+}
