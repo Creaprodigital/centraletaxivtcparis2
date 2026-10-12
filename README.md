@@ -27,3 +27,12 @@ npm run dev     # site (port 3000) + API (port 3001)
 npm run build   # build du site dans dist/apps/web
 npm start       # API en production
 ```
+
+## Déploiement sur Hostinger
+
+À chaque push, GitHub Actions compile le site et publie les fichiers prêts à servir
+(`index.html`, `assets/`, `.htaccess`) sur la branche **`deploy`**.
+
+Dans hPanel → Site web → **Git**, utilisez ce dépôt avec la branche `deploy`
+et le dossier `public_html` (ne pas déployer la branche du code source : elle n'a pas
+d'`index.html` à la racine, d'où l'erreur 403).
