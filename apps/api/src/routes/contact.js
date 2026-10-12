@@ -1,7 +1,7 @@
 import express from 'express';
 import nodemailer from 'nodemailer';
 import logger from '../utils/logger.js';
-import pb from '../utils/pocketbase.js';
+import db from '../utils/db.js';
 
 const router = express.Router();
 
@@ -27,14 +27,11 @@ router.post('/send-email', async (req, res) => {
     });
   }
 
-  // Save contact data to PocketBase
-  await pb.collection('contacts').create({
-    name,
-    email,
-    message,
-    phone: phone || null,
-    created: new Date().toISOString(),
-  });
+  // Save contact data to MySQL
+  await db.execute(
+    'INSERT INTO contacts (name, email, phone, message) VALUES (?, ?, ?, ?)',
+    [name, email, phone || null, message],
+  );
 
   // Send confirmation email to user
   await transporter.sendMail({

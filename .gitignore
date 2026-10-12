@@ -3,7 +3,5 @@ dist/
 .env
 .env.*
 !.env.example
-apps/pocketbase/pocketbase
-apps/pocketbase/pb_data/
 *.log
 .DS_Store

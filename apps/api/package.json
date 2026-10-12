@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "node --trace-deprecation --env-file=.env src/main.js",
     "start": "node --env-file=.env src/main.js",
-    "lint": "eslint . --quiet"
+    "lint": "eslint . --quiet",
+    "db:init": "node --env-file=.env src/db/init.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
@@ -16,7 +17,7 @@
     "helmet": "^8.0.0",
     "morgan": "^1.10.0",
     "nodemailer": "^6.9.0",
-    "pocketbase": "^0.25.0"
+    "mysql2": "^3.11.0"
   },
   "devDependencies": {
     "globals": "^15.14.0",
