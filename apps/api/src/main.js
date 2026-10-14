@@ -54,7 +54,7 @@ app.use('/hcgi/api', (req, res) => {
 });
 
 // Serve the built website (npm run build) and fall back to index.html for client-side routes.
-const webDir = fileURLToPath(new URL('../../../dist/apps/web', import.meta.url));
+const webDir = fileURLToPath(new URL('../../../dist', import.meta.url));
 
 if (existsSync(webDir)) {
 	app.use(express.static(webDir));

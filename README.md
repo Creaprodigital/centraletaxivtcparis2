@@ -24,7 +24,7 @@ cp apps/api/.env.example apps/api/.env   # puis renseigner les valeurs
 
 ```bash
 npm run dev     # site (port 3000, proxy /hcgi/api vers l'API) + API (port 3001)
-npm run build   # build du site dans dist/apps/web
+npm run build   # build du site dans dist
 npm start       # production : site compilé + API sur $PORT
 ```
 
