@@ -42,7 +42,7 @@ const Footer = () => {
             <div className="flex items-center mb-6">
               <Link to="/" className="inline-block group">
                 <img 
-                  src="https://horizons-cdn.hostinger.com/7a72ea70-cb24-40a5-8422-fec4efc28e77/2b9fc520e989e9e82971c8224408cc39.png" 
+                  src="/images/logo.png" 
                   alt="Centrale Taxi VTC Paris Logo" 
                   className="h-[40px] w-auto object-contain group-hover:scale-105 transition-transform duration-300"
                 />

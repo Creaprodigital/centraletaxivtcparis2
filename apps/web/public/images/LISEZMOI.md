@@ -1,0 +1,17 @@
+# Images du site
+
+Les images étaient hébergées sur le CDN de Hostinger Horizons, qui les a supprimées.
+Déposez ici les fichiers suivants (mêmes noms, mêmes extensions) :
+
+| Fichier | Où il apparaît |
+|---|---|
+| `logo.png` | Logo (en-tête et pied de page) |
+| `chauffeurs.webp` | Section « Chauffeurs » |
+| `confort.jpg` | Section « Confort » |
+| `vehicule-standard.jpg` | Flotte : Standard |
+| `vehicule-break.webp` | Flotte : Break |
+| `vehicule-business.png` | Flotte : Business |
+| `vehicule-van.png` | Flotte : Van |
+| `service-chauffeur.jpg` | Services : Service chauffeur |
+| `service-transfert-aeroport.jpg` | Services : Transfert aéroport |
+| `service-reservation-heure.jpg` | Services : Réservation à l'heure |

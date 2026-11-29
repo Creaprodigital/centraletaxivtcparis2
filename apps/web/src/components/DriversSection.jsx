@@ -13,7 +13,7 @@ const DriversSection = () => {
           <div className="relative">
             <div className="absolute inset-0 bg-primary/20 rounded-3xl transform -translate-x-4 translate-y-4 -z-10" />
             <img 
-              src="https://horizons-cdn.hostinger.com/7a72ea70-cb24-40a5-8422-fec4efc28e77/e5960d529fd329aa9073a6a226bbfb13.webp" 
+              src="/images/chauffeurs.webp" 
               alt={t('drivers.title')} 
               className="rounded-3xl shadow-2xl w-full h-[500px] object-cover"
             />

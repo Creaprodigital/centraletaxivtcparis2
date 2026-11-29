@@ -9,17 +9,17 @@ const ServicesSection = () => {
     {
       title: t('services.s1.title'),
       description: t('services.s1.desc'),
-      image: 'https://horizons-cdn.hostinger.com/7a72ea70-cb24-40a5-8422-fec4efc28e77/a9681053db3359ccede78f7d7310aed7.jpg'
+      image: '/images/service-chauffeur.jpg'
     },
     {
       title: t('services.s2.title'),
       description: t('services.s2.desc'),
-      image: 'https://horizons-cdn.hostinger.com/7a72ea70-cb24-40a5-8422-fec4efc28e77/1d1d3c7428ca27573e997834d74f9fac.jpg'
+      image: '/images/service-transfert-aeroport.jpg'
     },
     {
       title: t('services.s3.title'),
       description: t('services.s3.desc'),
-      image: 'https://horizons-cdn.hostinger.com/7a72ea70-cb24-40a5-8422-fec4efc28e77/0b61d25f6e4c2dd0c228f884e692e8be.jpg'
+      image: '/images/service-reservation-heure.jpg'
     }
   ];
 

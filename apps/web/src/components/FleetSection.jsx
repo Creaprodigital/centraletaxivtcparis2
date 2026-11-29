@@ -10,14 +10,14 @@ const FleetSection = () => {
     {
       title: t('fleet.standard'),
       description: t('fleet.standardDesc'),
-      image: 'https://horizons-cdn.hostinger.com/7a72ea70-cb24-40a5-8422-fec4efc28e77/d887284a21ede7aba521c3c16a8a0fb2.jpg',
+      image: '/images/vehicule-standard.jpg',
       capacity: '1-4 ' + t('fleet.passengers'),
       luggage: '3 ' + t('fleet.bags')
     },
     {
       title: t('fleet.break'),
       description: t('fleet.breakDesc'),
-      image: 'https://horizons-cdn.hostinger.com/7a72ea70-cb24-40a5-8422-fec4efc28e77/38bab8145c7a819451909dfdcf91767e.webp',
+      image: '/images/vehicule-break.webp',
       alt: 'Black Mercedes Break/Estate car - spacious family vehicle',
       capacity: '1-4 ' + t('fleet.passengers'),
       luggage: '4 ' + t('fleet.bags')
@@ -25,14 +25,14 @@ const FleetSection = () => {
     {
       title: t('fleet.business'),
       description: t('fleet.businessDesc'),
-      image: 'https://horizons-cdn.hostinger.com/7a72ea70-cb24-40a5-8422-fec4efc28e77/6b74e0eb0a70c2abaca2e1c839c5e975.png',
+      image: '/images/vehicule-business.png',
       capacity: '1-4 ' + t('fleet.passengers'),
       luggage: '3 ' + t('fleet.bags')
     },
     {
       title: t('fleet.van'),
       description: t('fleet.vanDesc'),
-      image: 'https://horizons-cdn.hostinger.com/7a72ea70-cb24-40a5-8422-fec4efc28e77/f0af5344070fa362801dc9f325eebd91.png',
+      image: '/images/vehicule-van.png',
       capacity: '1-8 ' + t('fleet.passengers'),
       luggage: '7 ' + t('fleet.bags')
     }
