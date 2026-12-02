@@ -10,7 +10,7 @@ const FleetSection = () => {
     {
       title: t('fleet.standard'),
       description: t('fleet.standardDesc'),
-      image: '/images/vehicule-standard.jpg',
+      image: '/images/vehicule-standard.webp',
       capacity: '1-4 ' + t('fleet.passengers'),
       luggage: '3 ' + t('fleet.bags')
     },
@@ -25,14 +25,14 @@ const FleetSection = () => {
     {
       title: t('fleet.business'),
       description: t('fleet.businessDesc'),
-      image: '/images/vehicule-business.png',
+      image: '/images/vehicule-business.webp',
       capacity: '1-4 ' + t('fleet.passengers'),
       luggage: '3 ' + t('fleet.bags')
     },
     {
       title: t('fleet.van'),
       description: t('fleet.vanDesc'),
-      image: '/images/vehicule-van.png',
+      image: '/images/vehicule-van.webp',
       capacity: '1-8 ' + t('fleet.passengers'),
       luggage: '7 ' + t('fleet.bags')
     }

@@ -1,5 +1,6 @@
 import dotenv from 'dotenv';
 import { existsSync } from 'node:fs';
+import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 dotenv.config({ path: fileURLToPath(new URL('../.env', import.meta.url)) });
 import express from 'express';
@@ -58,7 +59,11 @@ const webDir = fileURLToPath(new URL('../../../dist', import.meta.url));
 
 if (existsSync(webDir)) {
 	app.use(express.static(webDir));
-	app.get('/{*splat}', (req, res) => {
+	app.get('/{*splat}', (req, res, next) => {
+		// Missing files (e.g. /images/logo.png) get a real 404, only page routes get index.html.
+		if (path.extname(req.path)) {
+			return next();
+		}
 		res.sendFile('index.html', { root: webDir });
 	});
 } else {
@@ -66,6 +71,10 @@ if (existsSync(webDir)) {
 }
 
 app.use(errorMiddleware);
+
+app.use((req, res) => {
+	res.status(404).send('Not found');
+});
 
 const port = process.env.PORT || 3001;
 
