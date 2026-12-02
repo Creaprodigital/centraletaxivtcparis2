@@ -9,17 +9,17 @@ const ServicesSection = () => {
     {
       title: t('services.s1.title'),
       description: t('services.s1.desc'),
-      image: '/images/service-chauffeur.jpg'
+      image: '/images/service-chauffeur.webp'
     },
     {
       title: t('services.s2.title'),
       description: t('services.s2.desc'),
-      image: '/images/service-transfert-aeroport.jpg'
+      image: '/images/service-transfert-aeroport.webp'
     },
     {
       title: t('services.s3.title'),
       description: t('services.s3.desc'),
-      image: '/images/service-reservation-heure.jpg'
+      image: '/images/service-reservation-heure.webp'
     }
   ];
 

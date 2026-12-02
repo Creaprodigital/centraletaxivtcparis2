@@ -6,12 +6,12 @@ Déposez ici les fichiers suivants (mêmes noms, mêmes extensions) :
 | Fichier | Où il apparaît |
 |---|---|
 | `logo.png` | Logo (en-tête et pied de page) |
-| `chauffeurs.webp` | Section « Chauffeurs » |
-| `confort.jpg` | Section « Confort » |
+| `chauffeurs.webp` ✅ | Section « Chauffeurs » |
+| `confort.webp` ✅ | Section « Confort » |
 | `vehicule-standard.webp` ✅ | Flotte : Standard |
 | `vehicule-break.webp` ✅ | Flotte : Break |
 | `vehicule-business.webp` ✅ | Flotte : Business |
 | `vehicule-van.webp` ✅ | Flotte : Van |
-| `service-chauffeur.jpg` | Services : Service chauffeur |
-| `service-transfert-aeroport.jpg` | Services : Transfert aéroport |
-| `service-reservation-heure.jpg` | Services : Réservation à l'heure |
+| `service-chauffeur.webp` ✅ | Services : Service chauffeur |
+| `service-transfert-aeroport.webp` ✅ | Services : Transfert aéroport |
+| `service-reservation-heure.webp` ✅ | Services : Réservation à l'heure |

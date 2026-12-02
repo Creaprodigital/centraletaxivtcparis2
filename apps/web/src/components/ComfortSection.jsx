@@ -49,7 +49,7 @@ const ComfortSection = () => {
           <div className="order-1 lg:order-2 relative">
             <div className="absolute inset-0 bg-secondary/10 rounded-3xl transform translate-x-4 translate-y-4 -z-10" />
             <img 
-              src="/images/confort.jpg" 
+              src="/images/confort.webp" 
               alt="Femme d'affaires profitant du confort d'un VTC premium" 
               className="rounded-3xl shadow-2xl w-full h-[500px] object-cover"
             />
