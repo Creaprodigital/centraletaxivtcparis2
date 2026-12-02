@@ -5,7 +5,7 @@ Déposez ici les fichiers suivants (mêmes noms, mêmes extensions) :
 
 | Fichier | Où il apparaît |
 |---|---|
-| `logo.png` | Logo (en-tête et pied de page) |
+| `logo.webp` ✅ | Logo (en-tête et pied de page) |
 | `chauffeurs.webp` ✅ | Section « Chauffeurs » |
 | `confort.webp` ✅ | Section « Confort » |
 | `vehicule-standard.webp` ✅ | Flotte : Standard |

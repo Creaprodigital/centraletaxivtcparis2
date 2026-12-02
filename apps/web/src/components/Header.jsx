@@ -56,7 +56,7 @@ const Header = () => {
             onClick={() => setIsOpen(false)}
           >
             <img 
-              src="/images/logo.png" 
+              src="/images/logo.webp" 
               alt="Centrale Taxi VTC Paris Logo" 
               className="mobile-header-logo group-hover:scale-105 transition-transform duration-300"
             />
@@ -158,7 +158,7 @@ const Header = () => {
               <div className="flex flex-col space-y-8 mt-8">
                 <div className="flex items-center pb-6 border-b border-border">
                   <img 
-                    src="/images/logo.png" 
+                    src="/images/logo.webp" 
                     alt="Centrale Taxi VTC Paris Logo" 
                     className="mobile-header-logo"
                   />
