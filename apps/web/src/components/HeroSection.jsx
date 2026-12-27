@@ -1,6 +1,6 @@
 import React from 'react';
 import { Button } from '@/components/ui/button.jsx';
-import { Phone } from 'lucide-react';
+import { Star, Phone } from 'lucide-react';
 import { useTranslation } from '@/i18n/LanguageContext.jsx';
 
 const HeroSection = () => {
@@ -19,6 +19,16 @@ const HeroSection = () => {
       {/* Content */}
       <div className="relative z-10 w-full max-w-7xl mx-auto px-4 py-8 sm:px-6 md:px-8 md:py-16 lg:px-8 text-center flex flex-col items-center">
         
+        {/* Rating Badge */}
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 mb-6 sm:mb-8 shadow-xl">
+          <div className="flex text-yellow-400">
+            {[...Array(5)].map((_, i) => <Star key={i} className="w-4 h-4 sm:w-5 sm:h-5 fill-current" />)}
+          </div>
+          <span className="text-white font-medium text-sm sm:text-base tracking-wide">
+            {t('hero.rating')}
+          </span>
+        </div>
+
         {/* CTA Buttons Container - Vertically Stacked */}
         <div className="flex flex-col items-center justify-center gap-4 w-full max-w-sm sm:max-w-none mx-auto mb-8 sm:mb-12">
           {/* Stylized Call Button */}
@@ -47,10 +57,15 @@ const HeroSection = () => {
         </p>
 
         {/* Statistics Section */}
-        <div className="w-full max-w-3xl mx-auto grid grid-cols-2 gap-2 sm:gap-4 bg-black/40 backdrop-blur-md border border-white/10 rounded-2xl p-4 sm:p-8 shadow-2xl">
+        <div className="w-full max-w-4xl mx-auto grid grid-cols-3 gap-2 sm:gap-4 bg-black/40 backdrop-blur-md border border-white/10 rounded-2xl p-4 sm:p-8 shadow-2xl">
           <div className="flex flex-col items-center justify-center px-2">
             <span className="text-2xl sm:text-4xl md:text-5xl font-bold text-[#D4AF37] mb-1 sm:mb-2 tracking-tight">+2500</span>
             <span className="text-xs sm:text-sm md:text-base text-gray-300 font-medium text-center uppercase tracking-wider">{t('hero.courses')}</span>
+          </div>
+          
+          <div className="flex flex-col items-center justify-center px-2 border-l border-white/10">
+            <span className="text-2xl sm:text-4xl md:text-5xl font-bold text-[#D4AF37] mb-1 sm:mb-2 tracking-tight">4.9/5</span>
+            <span className="text-xs sm:text-sm md:text-base text-gray-300 font-medium text-center uppercase tracking-wider">{t('hero.satisfaction')}</span>
           </div>
           
           <div className="flex flex-col items-center justify-center px-2 border-l border-white/10">

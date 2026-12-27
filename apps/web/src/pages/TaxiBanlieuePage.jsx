@@ -1,7 +1,7 @@
 import React from 'react';
 import { Helmet } from 'react-helmet';
 import { Button } from '@/components/ui/button';
-import { Phone, Map, Calendar, Users } from 'lucide-react';
+import { Phone, Map, Calendar, Star, Users } from 'lucide-react';
 import { useTranslation } from '@/i18n/LanguageContext.jsx';
 
 const TaxiBanlieuePage = () => {
@@ -16,6 +16,13 @@ const TaxiBanlieuePage = () => {
       <main className="pt-10 pb-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl md:text-5xl font-bold text-secondary mb-6">{t('taxiBanlieue.title')}</h1>
+
+          <div className="flex items-center justify-center space-x-2 mb-6">
+            <div className="flex text-yellow-400">
+              {[...Array(5)].map((_, i) => (<Star key={i} className="w-6 h-6 fill-current" />))}
+            </div>
+            <span className="text-xl font-bold text-gray-800">4.9/5</span>
+          </div>
 
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-8">{t('taxiBanlieue.desc')}</p>
 

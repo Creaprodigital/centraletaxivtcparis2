@@ -36,11 +36,13 @@ export const translations = {
       f3: 'Paiement CB ou espèces',
     },
     hero: {
+      rating: '4.9/5 sur Google Avis',
       callNow: 'APPELER MAINTENANT',
       callSub: 'Disponible immédiatement - Chauffeur en route en quelques minutes',
       bookOnline: 'RÉSERVER EN LIGNE',
       desc: 'Arrivée en 5 à 10 minutes partout en Île-de-France - Prix fixes - pas de surprise - Paiement CB accepté - Confirmation immédiate',
       courses: 'Courses effectuées',
+      satisfaction: 'Satisfaction client',
       arrival: "Temps d'arrivée",
     },
     resHero: {
@@ -285,11 +287,13 @@ export const translations = {
       f3: 'Card or cash payment',
     },
     hero: {
+      rating: '4.9/5 on Google Reviews',
       callNow: 'CALL NOW',
       callSub: 'Available immediately - Driver on the way in minutes',
       bookOnline: 'BOOK ONLINE',
       desc: 'Arrival in 5 to 10 minutes anywhere in Île-de-France - Fixed prices - no surprises - Card payment accepted - Instant confirmation',
       courses: 'Trips completed',
+      satisfaction: 'Customer satisfaction',
       arrival: 'Arrival time',
     },
     resHero: {
@@ -534,11 +538,13 @@ export const translations = {
       f3: 'Pago con tarjeta o en efectivo',
     },
     hero: {
+      rating: '4.9/5 en Google Reseñas',
       callNow: 'LLAMAR AHORA',
       callSub: 'Disponible inmediatamente - Conductor en camino en minutos',
       bookOnline: 'RESERVAR ONLINE',
       desc: 'Llegada en 5 a 10 minutos en toda Île-de-France - Precios fijos - sin sorpresas - Pago con tarjeta aceptado - Confirmación inmediata',
       courses: 'Viajes realizados',
+      satisfaction: 'Satisfacción del cliente',
       arrival: 'Tiempo de llegada',
     },
     resHero: {
@@ -783,11 +789,13 @@ export const translations = {
       f3: 'Pagamento con carta o contanti',
     },
     hero: {
+      rating: '4.9/5 su Google Recensioni',
       callNow: 'CHIAMA ORA',
       callSub: 'Disponibile immediatamente - Autista in arrivo in pochi minuti',
       bookOnline: 'PRENOTA ONLINE',
       desc: 'Arrivo in 5-10 minuti ovunque in Île-de-France - Prezzi fissi - nessuna sorpresa - Pagamento con carta accettato - Conferma immediata',
       courses: 'Corse effettuate',
+      satisfaction: 'Soddisfazione del cliente',
       arrival: 'Tempo di arrivo',
     },
     resHero: {
@@ -1032,11 +1040,13 @@ export const translations = {
       f3: 'الدفع بالبطاقة أو نقداً',
     },
     hero: {
+      rating: '4.9/5 على تقييمات Google',
       callNow: 'اتصل الآن',
       callSub: 'متاح فوراً - السائق في الطريق خلال دقائق',
       bookOnline: 'احجز عبر الإنترنت',
       desc: 'الوصول خلال 5 إلى 10 دقائق في أي مكان بمنطقة إيل دو فرانس - أسعار ثابتة - بلا مفاجآت - الدفع بالبطاقة مقبول - تأكيد فوري',
       courses: 'رحلات منجزة',
+      satisfaction: 'رضا العملاء',
       arrival: 'وقت الوصول',
     },
     resHero: {
@@ -1281,11 +1291,13 @@ export const translations = {
       f3: 'Оплата картой или наличными',
     },
     hero: {
+      rating: '4.9/5 в Google отзывах',
       callNow: 'ЗВОНИТЕ СЕЙЧАС',
       callSub: 'Доступен немедленно - Водитель в пути через несколько минут',
       bookOnline: 'БРОНИРОВАТЬ ОНЛАЙН',
       desc: 'Прибытие за 5–10 минут в любой точке Иль-де-Франса - Фиксированные цены - без сюрпризов - Оплата картой - Мгновенное подтверждение',
       courses: 'Выполнено поездок',
+      satisfaction: 'Удовлетворённость клиентов',
       arrival: 'Время прибытия',
     },
     resHero: {
@@ -1530,11 +1542,13 @@ export const translations = {
       f3: '刷卡或现金支付',
     },
     hero: {
+      rating: 'Google 评分 4.9/5',
       callNow: '立即拨打',
       callSub: '即刻可用 - 司机数分钟内出发',
       bookOnline: '在线预订',
       desc: '5至10分钟内到达法兰西岛大区任何地点 - 固定价格 - 无意外 - 接受银行卡支付 - 即时确认',
       courses: '已完成行程',
+      satisfaction: '客户满意度',
       arrival: '到达时间',
     },
     resHero: {
@@ -1779,11 +1793,13 @@ export const translations = {
       f3: 'Betaling met kaart of contant',
     },
     hero: {
+      rating: '4.9/5 op Google Reviews',
       callNow: 'NU BELLEN',
       callSub: 'Direct beschikbaar - Chauffeur onderweg binnen enkele minuten',
       bookOnline: 'ONLINE BOEKEN',
       desc: 'Aankomst binnen 5 tot 10 minuten overal in Île-de-France - Vaste prijzen - geen verrassingen - Betaling met kaart geaccepteerd - Directe bevestiging',
       courses: 'Ritten voltooid',
+      satisfaction: 'Klanttevredenheid',
       arrival: 'Aankomsttijd',
     },
     resHero: {
