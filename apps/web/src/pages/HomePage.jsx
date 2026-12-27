@@ -4,7 +4,6 @@ import HeroSection from '@/components/HeroSection.jsx';
 import BookingIframe from '@/components/BookingIframe.jsx';
 import FleetSection from '@/components/FleetSection.jsx';
 import AirportPricingSection from '@/components/AirportPricingSection.jsx';
-import GoogleReviewsSection from '@/components/GoogleReviewsSection.jsx';
 import WhyChooseUsSection from '@/components/WhyChooseUsSection.jsx';
 import ServicesSection from '@/components/ServicesSection.jsx';
 import CitiesServiceSection from '@/components/CitiesServiceSection.jsx';
@@ -25,7 +24,6 @@ const HomePage = () => {
         <BookingIframe />
         <FleetSection />
         <AirportPricingSection />
-        <GoogleReviewsSection />
         <WhyChooseUsSection />
         <ServicesSection />
         <CitiesServiceSection />
