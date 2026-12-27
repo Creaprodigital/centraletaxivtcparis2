@@ -43,6 +43,6 @@ Une seule application Node sert le site **et** l'API (`/hcgi/api/...`).
 
 Variables d'environnement à déclarer dans hPanel (voir `apps/api/.env.example`) :
 `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, `DB_NAME`, `SMTP_SERVER`, `SMTP_PORT`,
-`SMTP_EMAIL`, `SMTP_PASSWORD`, `SMTP_FROM_NAME`, `GOOGLE_PLACES_API_KEY`.
+`SMTP_EMAIL`, `SMTP_PASSWORD`, `SMTP_FROM_NAME`.
 
 Les tables MySQL se créent en important `apps/api/src/db/schema.sql` dans phpMyAdmin.

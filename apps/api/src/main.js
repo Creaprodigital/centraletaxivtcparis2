@@ -37,7 +37,7 @@ process.on('SIGTERM', async () => {
 	process.exit();
 });
 
-// CSP is off: the site loads Google Fonts, Google reviews photos and the booking iframe.
+// CSP is off: the site loads Google Fonts and the booking iframe.
 app.use(helmet({ contentSecurityPolicy: false, crossOriginEmbedderPolicy: false }));
 app.use(cors({
 	origin: process.env.CORS_ORIGIN,
